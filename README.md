@@ -3,6 +3,14 @@ Advanced Programming for Data Science repository containing support material and
 
 ---
 
+## 📅 Assessment Schedule
+
+Assessment dates, grading weights, and requirements for the Grade Replacement Exam.
+
+[![Assessment Schedule](https://img.shields.io/badge/Assessment-Schedule-2563EB?style=for-the-badge&logoColor=white)](rsc/Schedule.md)
+
+---
+
 ## 🌐 Online Environment
 
 Run notebooks directly in your browser — **no installation required**:

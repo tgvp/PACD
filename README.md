@@ -155,6 +155,23 @@ The notebook loads the Adult Census Income dataset from UCI using `ucimlrepo`. R
 
 ---
 
+## 📆 Week 7
+
+### Feature Engineering with Pipelines
+
+Clean the Movies dataset, create time-based features from release dates, and combine numerical and categorical transformations with scikit-learn pipelines. Visualize the preprocessing workflow and export the transformed data.
+
+| 🧩 Student | 🔒 Solution (coming soon) |
+| :---: | :---: |
+| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/PACD/blob/main/Week_7/mds-pr-week-7-student.ipynb) | ![GitHub Solution — unavailable](https://img.shields.io/badge/GitHub-Solution-9CA3AF?style=for-the-badge&logo=github&logoColor=D1D5DB&labelColor=6B7280) |
+| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/PACD/blob/main/Week_7/mds-pr-week-7-student.ipynb) | ![Colab Solution — unavailable](https://img.shields.io/badge/Colab-Solution-9CA3AF?style=for-the-badge&logo=googlecolab&logoColor=D1D5DB&labelColor=6B7280) |
+
+[![Download Movies CSV](https://img.shields.io/badge/Download-Movies_CSV-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/raw/movies_dataset.csv)
+
+For Colab, download and upload `movies_dataset.csv` using the Files panel before working with the dataset. For local use, copy `raw/movies_dataset.csv` into the notebook working directory.
+
+---
+
 ## 📝 Quizzes
 
 [![Quiz NumPy Practice I](https://img.shields.io/badge/Quiz-NumPy_Practice_I-F98012?style=for-the-badge&logo=moodle&logoColor=white)](https://moodle.deisi.ulusofona.pt/mod/quiz/view.php?id=1417)

@@ -146,10 +146,10 @@ Cleaning the Adult Census Income dataset, encoding categorical features, scaling
 
 Build reusable preprocessing pipelines with scikit-learn: custom cleaning, missing-value imputation, categorical encoding, numerical scaling, and column-wise transformations. Practise with the Adult Census Income and Bank Marketing datasets.
 
-| 🧩 Student | 🔒 Solution (coming soon) |
+| 🧩 Student | 🔑 Solution |
 | :---: | :---: |
-| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/PACD/blob/main/Week_6/mds-pr-week-6-student.ipynb) | ![GitHub Solution — unavailable](https://img.shields.io/badge/GitHub-Solution-9CA3AF?style=for-the-badge&logo=github&logoColor=D1D5DB&labelColor=6B7280) |
-| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/PACD/blob/main/Week_6/mds-pr-week-6-student.ipynb) | ![Colab Solution — unavailable](https://img.shields.io/badge/Colab-Solution-9CA3AF?style=for-the-badge&logo=googlecolab&logoColor=D1D5DB&labelColor=6B7280) |
+| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/PACD/blob/main/Week_6/mds-pr-week-6-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/PACD/blob/main/Week_6/mds-pr-week-6-solution.ipynb) |
+| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/PACD/blob/main/Week_6/mds-pr-week-6-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/PACD/blob/main/Week_6/mds-pr-week-6-solution.ipynb) |
 
 The notebook loads the Adult Census Income dataset from UCI using `ucimlrepo`. Run the setup cells and install the listed packages if needed.
 

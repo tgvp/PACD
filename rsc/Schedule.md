@@ -6,7 +6,7 @@ Grades use the Portuguese higher education grading scale, from 0 to 20. The poin
 | :--- | :--- | :---: | :---: |
 | Module I Exam (30%) | 5 November 2026 | 6 | ✅ |
 | Module II — Exam 1 (20%) | 12 November 2026 | 4 | ✅ |
-| Module I — Grade Replacement Exam (30%) | 10 December 2026 | 6 (replacement) | — |
+| Module I — Grade Replacement Exam (30%) | 10 December 2026 | 6 (replacement) | ✅ |
 | Module II — Exam 2 (20%) | 17 December 2026 | 4 | — |
 | Project (10%) and Oral Defence (20%) | Scheduled for: 10 December 2026; submission due: 7 January 2027 | Project: 2; Defence: 4 | — |
 

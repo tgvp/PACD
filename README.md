@@ -170,6 +170,18 @@ Clean the Movies dataset, create time-based features from release dates, and com
 
 For Colab, download and upload `movies_dataset.csv` using the Files panel before working with the dataset. For local use, copy `raw/movies_dataset.csv` into the notebook working directory.
 
+## 📆 Week 8
+
+### Review
+
+Choose one of the datasets provided, clean the data, and carry out an Exploratory Data Analysis (EDA).
+
+Use the notebooks from previous classes as a reference, especially those from `Weeks 2, 3, 4 and 5`, as well as the `additional notebooks provided`, such as those that are Extra or in Basics sections.
+
+[![Download Auto CSV](https://img.shields.io/badge/Download-Auto_CSV-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/raw/messy_auto_mpg.csv)
+
+[![Download Students CSV](https://img.shields.io/badge/Download-Students_CSV-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/raw/messy_student_performance.csv)
+
 ---
 
 ## 📝 Quizzes

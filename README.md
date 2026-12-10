@@ -176,7 +176,7 @@ For Colab, download and upload `movies_dataset.csv` using the Files panel before
 
 Choose one of the datasets provided, clean the data, and carry out an Exploratory Data Analysis (EDA).
 
-Use the notebooks from previous classes as a reference, especially those from `Weeks 2, 3, 4 and 5`, as well as the `additional notebooks provided`, such as those that are Extra or in Basics sections.
+Use the notebooks from previous classes as a reference, especially those from `Weeks 2, 3, 4 and 5`, as well as the `additional notebooks provided`, such as those that are `Extra or in Basics sections`.
 
 [![Download Auto CSV](https://img.shields.io/badge/Download-Auto_CSV-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/raw/messy_auto_mpg.csv)
 

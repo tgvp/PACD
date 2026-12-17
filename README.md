@@ -200,7 +200,7 @@ Choose **one dataset** and submit a Jupyter notebook presenting your **explorato
 | Oral presentation and defence | **7 January 2027** | 20% |
 
 [![Project Brief](https://img.shields.io/badge/Project-Brief-2563EB?style=for-the-badge&logoColor=white)](Project/Definition.md)
-[![Moodle](https://img.shields.io/badge/Moodle-Log_in-F98012?style=for-the-badge&logo=moodle&logoColor=white)](https://moodle.deisi.ulusofona.pt/)
+[![Submit Notebook on Moodle](https://img.shields.io/badge/Moodle-Submit_Notebook-F98012?style=for-the-badge&logo=moodle&logoColor=white)](https://moodle.deisi.ulusofona.pt/mod/assign/view.php?id=1567)
 
 ### Datasets
 

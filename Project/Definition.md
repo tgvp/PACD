@@ -13,7 +13,7 @@ Conclude with your main findings. Explain how they answer your question, point t
 | Jupyter notebook (`.ipynb`) | Submit via the course Moodle page by **7 January 2027** | 10% (2 out of 20 points) |
 | Oral presentation and defence | **7 January 2027** | 20% (4 out of 20 points) |
 
-Upload your notebook to the project assignment on the [course Moodle platform](https://moodle.deisi.ulusofona.pt/). Before submitting, restart the kernel and run all cells in order. Include the dataset filename and explain where to place the CSV so the work can be reproduced.
+Upload your notebook to the [project assignment on Moodle](https://moodle.deisi.ulusofona.pt/mod/assign/view.php?id=1567). Before submitting, restart the kernel and run all cells in order. Include the dataset filename and explain where to place the CSV so the work can be reproduced.
 
 ## Datasets
 

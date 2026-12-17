@@ -190,9 +190,9 @@ Use the notebooks from previous classes as a reference, especially those from `W
 
 ---
 
-## 📊 Project — Data Preprocessing
+## 📊 Project — Data Preprocessing and Exploratory Data Analysis
 
-Choose **one dataset** and document your preprocessing decisions in a Jupyter notebook. See the project brief for the assessment criteria.
+Choose **one dataset** and submit a Jupyter notebook presenting your **exploratory data analysis (EDA)**. Document how you prepared the data and use summary statistics and visualisations to explain your main findings. See the project brief for the assessment criteria.
 
 | Assessment | Date | Weight |
 | :--- | :--- | :---: |

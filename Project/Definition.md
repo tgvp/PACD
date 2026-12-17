@@ -1,6 +1,10 @@
-# Project — Data Preprocessing
+# Project — Data Preprocessing and Exploratory Data Analysis
 
-Choose **one dataset** and prepare it for analysis in a Jupyter notebook. Show what you found in the original data, explain your decisions, and demonstrate how you checked the result.
+Your final deliverable is a **Jupyter notebook presenting an exploratory data analysis (EDA)** of **one dataset**.
+
+Start with a question about the data. Inspect the original CSV, explain your preprocessing decisions and check their effects. Then explore the cleaned data using summary statistics and visualisations. Examine distributions, compare groups or investigate relationships between variables.
+
+Conclude with your main findings. Explain how they answer your question, point to the evidence in your notebook and discuss what the data cannot tell you.
 
 ## Submission and oral defence
 
@@ -25,20 +29,21 @@ Upload your notebook to the project assignment on the [course Moodle platform](h
 
 | Criterion | What to show |
 | :--- | :--- |
-| Organisation and reproducibility | Use headings and short Markdown explanations to connect the steps. Make sure the notebook runs from the original CSV to the final table. |
+| Organisation and reproducibility | Use headings and short Markdown explanations to connect the steps. Make sure the notebook runs from the original CSV through the final analysis. |
 | Data inspection | Describe what each row represents. Check data types, missing values, duplicates, inconsistent categories and unusual values. Report which issues you found. |
 | Preprocessing decisions | Explain why each treatment suits the data. Justify decisions to retain, change or remove values and columns. |
 | Validation | Compare the original and processed data. Use counts, summaries or plots to show what changed and identify any remaining limitations. |
+| Exploratory data analysis | Choose summaries and clearly labelled plots that address your question. Interpret the patterns you find and support your conclusions with evidence. |
 
 ### Oral presentation and defence — 20%
 
-Use the submitted notebook to explain your work. Select examples that show how your decisions affected the data.
+Present your question and main findings using the submitted notebook. Explain how your preprocessing decisions affected the analysis.
 
 | Criterion | What to demonstrate |
 | :--- | :--- |
-| Clarity and structure | Introduce the dataset and guide the audience from the main data quality issues to the final result. |
+| Clarity and structure | Introduce the dataset and guide the audience from your initial question through data preparation to your findings. |
 | Technical understanding | Explain how your code works and why you chose each preprocessing method over plausible alternatives. |
-| Interpretation of results | Use evidence from the notebook to explain the impact of your choices and their limitations. |
+| Interpretation of results | Explain what your plots and statistics reveal about the data and where the evidence limits your conclusions. |
 | Answers to questions | Refer to specific cells or outputs when defending your decisions and discuss how a different approach might change the result. |
 
 ## Papers

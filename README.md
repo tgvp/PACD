@@ -190,6 +190,28 @@ Use the notebooks from previous classes as a reference, especially those from `W
 
 ---
 
+## 📊 Project — Data Preprocessing
+
+Choose **one dataset** and document your preprocessing decisions in a Jupyter notebook. See the project brief for the assessment criteria.
+
+| Assessment | Date | Weight |
+| :--- | :--- | :---: |
+| Submit the Jupyter notebook (`.ipynb`) via the course Moodle page | By **7 January 2027** | 10% |
+| Oral presentation and defence | **7 January 2027** | 20% |
+
+[![Project Brief](https://img.shields.io/badge/Project-Brief-2563EB?style=for-the-badge&logoColor=white)](Project/Definition.md)
+[![Moodle](https://img.shields.io/badge/Moodle-Log_in-F98012?style=for-the-badge&logo=moodle&logoColor=white)](https://moodle.deisi.ulusofona.pt/)
+
+### Datasets
+
+[![Download Breast Cancer CSV](https://img.shields.io/badge/Download-Breast_Cancer-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/Project/Datasets/breast-cancer.csv)
+[![Download Diabetes CSV](https://img.shields.io/badge/Download-Diabetes-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/Project/Datasets/diabetes.csv)
+[![Download Student Performance — Mathematics CSV](https://img.shields.io/badge/Download-Student_Mathematics-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/Project/Datasets/student-mat.csv)
+[![Download Student Performance — Portuguese CSV](https://img.shields.io/badge/Download-Student_Portuguese-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/Project/Datasets/student-por.csv)
+[![Download Wine Quality CSV](https://img.shields.io/badge/Download-Wine_Quality-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/PACD/main/Project/Datasets/wine-quality.csv)
+
+---
+
 <details>
 <summary><h2>🐍 Python Basics</h2></summary>
 
